@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "ultimate_sorcery",
+  "version": "${version}",
+  "name": "Jujutsu Kaisen: Ultimate Sorcery",
+  "description": "A Jujutsu Kaisen-inspired sorcery and technique mod with a radial technique wheel.",
+  "authors": [
+    "Ultimate Sorcery Team"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ultimatesorcery.jjk.UltimateSorcery"
+    ],
+    "client": [
+      "com.ultimatesorcery.jjk.client.UltimateSorceryClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
